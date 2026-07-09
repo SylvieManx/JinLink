@@ -47,11 +47,6 @@ public interface RegexConstants extends RegexPool {
     String ACCOUNT = "^[a-zA-Z][a-zA-Z0-9_]{4,15}$";
 
     /**
-     * 密码：包含至少8个字符，包括大写字母、小写字母、数字和特殊字符
-     */
-    String PASSWORD = "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$";
-
-    /**
      * 通用状态（0表示正常，1表示停用）
      */
     String STATUS = "^[01]$";

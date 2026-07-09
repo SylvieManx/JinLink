@@ -40,11 +40,6 @@ public class RegexPatternPoolFactory extends PatternPool {
     public static final Pattern ACCOUNT = get(RegexConstants.ACCOUNT);
 
     /**
-     * 密码：包含至少8个字符，包括大写字母、小写字母、数字和特殊字符
-     */
-    public static final Pattern PASSWORD = get(RegexConstants.PASSWORD);
-
-    /**
      * 通用状态（0表示正常，1表示停用）
      */
     public static final Pattern STATUS = get(RegexConstants.STATUS);
